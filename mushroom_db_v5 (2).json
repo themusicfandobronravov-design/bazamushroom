@@ -1,0 +1,200 @@
+[
+  {
+    "id": "porcini",
+    "name": "Белый гриб",
+    "type": "edible",
+    "img": "https://excursion.org.ru/wp-content/uploads/2022/07/borovik.jpg"
+  },
+  {
+    "id": "boletus",
+    "name": "Подберёзовик",
+    "type": "edible",
+    "img": "https://cdn1.flamp.ru/6faf4086cecbad2b867051f1677a71f3.jpg"
+  },
+  {
+    "id": "aspen",
+    "name": "Подосиновик",
+    "type": "edible",
+    "img": "https://i.cdn01.ru/files/users/images/0a/d3/0ad3d79eef191ee10f1e7271020be31a.png"
+  },
+  {
+    "id": "butter",
+    "name": "Маслёнок",
+    "type": "edible",
+    "img": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_672b8b90d27aad46be0746d8_672bb760b708c85f630f2296/scale_1200"
+  },
+  {
+    "id": "chanterelle",
+    "name": "Лисичка",
+    "type": "edible",
+    "img": "https://avatars.dzeninfra.ru/get-zen_doc/5235782/pub_634532df4c004438981f4667_63455fc1f9c01739a39d3b54/scale_1200"
+  },
+  {
+    "id": "oyster",
+    "name": "Вешенка",
+    "type": "conditional",
+    "img": "http://avatars.mds.yandex.net/get-vthumb/3364931/c4ef9500e03b61800e468b25bdc56a96/800x450"
+  },
+  {
+    "id": "champignon",
+    "name": "Шампиньон",
+    "type": "edible",
+    "img": "https://files.shroomery.org/files/15-51/057072153-DSC_4826.jpg"
+  },
+  {
+    "id": "honey",
+    "name": "Опёнок осенний",
+    "type": "conditional",
+    "img": "https://travelask.ru/system/images/files/001/339/730/wysiwyg/DSCF0284.JPG?1564375482"
+  },
+  {
+    "id": "ceasar",
+    "name": "Мухомор Цезаря",
+    "type": "edible",
+    "img": "https://avatars.mds.yandex.net/i?id=2cedd0dc58f13fd683fdc71899246a2b_l-5886904-images-thumbs&n=13"
+  },
+  {
+    "id": "morel",
+    "name": "Сморчок",
+    "type": "conditional",
+    "img": "https://www.starcek.com/wp-content/uploads/2024/01/kuzu-gobegi-mantari-nedir-shutter-33.jpg"
+  },
+  {
+    "id": "milkcap",
+    "name": "Груздь настоящий",
+    "type": "edible",
+    "img": "https://mycology.su/wp-content/uploads/2010/08/Lactarius-resimus-2015-08-22-IMG_2460.jpg"
+  },
+  {
+    "id": "russula",
+    "name": "Сыроежка",
+    "type": "edible",
+    "img": "https://forum.toadstool.ru/uploads/monthly_03_2016/post-3029-0-36069700-1457428358.jpg"
+  },
+  {
+    "id": "valui",
+    "name": "Валуй",
+    "type": "conditional",
+    "img": "https://avatars.mds.yandex.net/get-vthumb/929994/df9179c5dacd288d91e06be71d065bdd/564x318_1"
+  },
+  {
+    "id": "volnushka",
+    "name": "Волнушка",
+    "type": "conditional",
+    "img": "https://stihi.ru/pics/2019/11/03/8674.jpg"
+  },
+  {
+    "id": "charbonnier",
+    "name": "Рядовка серая",
+    "type": "edible",
+    "img": "https://avatars.mds.yandex.net/i?id=3f9ee2704f51ed24bef6cd19c4bf6283_l-9099210-images-thumbs&n=13"
+  },
+  {
+    "id": "inkycap",
+    "name": "Навозник",
+    "type": "conditional",
+    "img": "https://avatars.mds.yandex.net/i?id=89fc40687bf4c792b9c375f9fd7c339d_l-7547473-images-thumbs&n=13"
+  },
+  {
+    "id": "stropharia",
+    "name": "Сине-зелёная строфария (условно)",
+    "type": "conditional",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/2011-09-24_Stropharia_aeruginosa_crop.jpg/1280px-2011-09-24_Stropharia_aeruginosa_crop.jpg"
+  },
+  {
+    "id": "deathcap",
+    "name": "Бледная поганка",
+    "type": "poison",
+    "img": "https://i.sprosivracha.com/storage/upload/articles/4712067a1.jpg"
+  },
+  {
+    "id": "amanita_red",
+    "name": "Мухомор красный",
+    "type": "poison",
+    "img": "https://i.pinimg.com/736x/ad/19/f9/ad19f9e6015225daa3c055d0d46c163e.jpg"
+  },
+  {
+    "id": "panther",
+    "name": "Мухомор пантерный",
+    "type": "poison",
+    "img": "https://avatars.mds.yandex.net/i?id=1e9a0ec676b34b4b24cfc14b0c409893_l-5268598-images-thumbs&n=13"
+  },
+  {
+    "id": "false_honey",
+    "name": "Ложноопёнок (кирпично-красный)",
+    "type": "poison",
+    "img": "https://сельхозпортал.рф/wp-content/uploads/2017/01/lozhnoopenok-kirpichno-krasnyj.jpg"
+  },
+  {
+    "id": "galerina",
+    "name": "Галерина окаймлённая",
+    "type": "poison",
+    "img": "https://растимдетей.рф/storage/news/August2024/c530bab0ca14e03c708259de9ed561ee.jpeg"
+  },
+  {
+    "id": "fibercap",
+    "name": "Волоконница",
+    "type": "poison",
+    "img": "https://cdn-main.infourok.ru/is05/05d4/00013e53-04266a8d.jpg"
+  },
+  {
+    "id": "satan_boletus",
+    "name": "Сатанинский гриб",
+    "type": "poison",
+    "img": "https://i.cdn01.ru/files/users/images/eb/e9/ebe9a0f24b280251a981cedb71264f43.jpg"
+  },
+  {
+    "id": "webcap",
+    "name": "Паутинник горный",
+    "type": "poison",
+    "img": "https://avatars.mds.yandex.net/i?id=de192d26b56f6f81ba389533197fabd4_l-5848407-images-thumbs&n=13"
+  },
+  {
+    "id": "lorel",
+    "name": "Строчок",
+    "type": "conditional",
+    "img": "https://avatars.mds.yandex.net/i?id=9dede96a38a4042de33b760f04e3cae9684f6d21-4709974-images-thumbs&n=13"
+  },
+  {
+    "id": "clitocybe_gibba",
+    "name": "Говорушка ворончатая ",
+    "type": "conditional",
+    "img": "https://avatars.mds.yandex.net/i?id=fd4d30d6a1e063199c8b94e15c12f6e4_l-4010157-images-thumbs&n=13"
+  },
+  {
+    "id": "bitter_boletus",
+    "name": "Желчный гриб",
+    "type": "poison",
+    "img": "https://wikigrib.ru/raspoznavaniye-gribov/36128/110037520a8b5e3ea41f204d41c2f9bf.jpg"
+  },
+  {
+    "id": "boletus_bovinus",
+    "name": "Козляк",
+    "type": "edible",
+    "img": "https://mycology.su/wp-content/uploads/2016/09/Suillus-bovinus-2015-07-21-IMG_7608-Tatiana-Bulyonkova.jpg"
+  },
+  {
+    "id": "mossiness_mushroom",
+    "name": "Моховик",
+    "type": "edible",
+    "img": "https://www.tursar.ru/uploads/img1133_5.jpg"
+  },
+  {
+    "id": "russula_delica",
+    "name": "Подгруздок белый",
+    "type": "edible",
+    "img": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6561ec4f84ef1976909a7c88_65624176b4cb715fa00b9243/scale_1200"
+  },
+  {
+    "id": "lactarius_vellereus",
+    "name": "Скрипица",
+    "type": "conditional",
+    "img": "https://avatars.mds.yandex.net/i?id=5dd9c78136561bb683852ed745929305_l-4633663-images-thumbs&n=13"
+  },
+  {
+    "id": "shaggy_scalycap",
+    "name": "Чешуйчатка обыкновенная",
+    "type": "conditional",
+    "img": "https://i.ytimg.com/vi/pMQR29cNi5c/hqdefault.jpg"
+  }
+]
